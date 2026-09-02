@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luisa María Romero Martínez — Ingeniera Mecatrónica</title>
+<meta name="description" content="Ingeniera Mecatrónica y especialista en Gerencia de Proyectos. Automatización, IoT, sistemas embebidos y gestión de proyectos técnicos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F5F6F2;
+    --ink:#16232B;
+    --ink-soft:#4E5F66;
+    --rule:#CBD2CB;
+    --rule-soft:#E1E5DE;
+    --teal:#0B6E63;
+    --amber:#B5730E;
+    --gutter:9.5rem;
+  }
+
+  *{box-sizing:border-box}
+
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Source Serif 4",Georgia,serif;
+    font-size:17px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .wrap{
+    max-width:60rem;
+    margin:0 auto;
+    padding:0 1.75rem 5rem;
+  }
+
+  /* ---------- language toggle ---------- */
+  .lang{
+    position:sticky;
+    top:0;
+    z-index:10;
+    display:flex;
+    justify-content:flex-end;
+    gap:.25rem;
+    padding:.9rem 0 .5rem;
+    background:linear-gradient(var(--paper) 70%,rgba(245,246,242,0));
+  }
+  .lang button{
+    font-family:"Archivo",system-ui,sans-serif;
+    font-size:.78rem;
+    font-weight:600;
+    letter-spacing:.04em;
+    color:var(--ink-soft);
+    background:none;
+    border:1px solid transparent;
+    border-radius:2px;
+    padding:.25rem .5rem;
+    cursor:pointer;
+  }
+  .lang button:hover{color:var(--ink)}
+  .lang button[aria-pressed="true"]{
+    color:var(--teal);
+    border-color:var(--rule);
+    background:#fff;
+  }
+
+  /* ---------- hero ---------- */
+  header.hero{padding:1rem 0 3.5rem}
+
+  h1{
+    font-family:"Archivo",system-ui,sans-serif;
+    font-weight:700;
+    font-size:clamp(2.4rem,7vw,4.4rem);
+    line-height:.98;
+    letter-spacing:-.025em;
+    margin:0;
+  }
+  h1 .given{display:block}
+  h1 .family{display:block;color:var(--ink-soft)}
+
+  /* dimension line — drafting annotation under the name */
+  .dim{
+    display:flex;
+    align-items:center;
+    gap:.75rem;
+    margin:1.5rem 0 0;
+  }
+  .dim .tick{width:1px;height:14px;background:var(--ink);flex:none}
+  .dim .bar{height:1px;background:var(--rule);flex:1 1 auto;min-width:.75rem}
+  .dim .label{
+    font-family:"Archivo",system-ui,sans-serif;
+    font-size:.8rem;
+    font-weight:500;
+    letter-spacing:.02em;
+    color:var(--ink);
+    flex:none;
+  }
+
+  .lede{
+    margin:2.25rem 0 0;
+    max-width:36em;
+    font-size:1.06rem;
+  }
+
+  .meta{
+    margin-top:2rem;
+    display:flex;
+    flex-wrap:wrap;
+    gap:.4rem 1.5rem;
+    font-family:"Archivo",system-ui,sans-serif;
+    font-size:.86rem;
+  }
+  .meta a{color:var(--teal);text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:1px}
+  .meta a:hover{border-bottom-color:var(--teal)}
+  .meta span{color:var(--ink-soft)}
+
+  .status{
+    margin-top:1.75rem;
+    display:inline-flex;
+    align-items:baseline;
+    gap:.6rem;
+    font-family:"Archivo",system-ui,sans-serif;
+    font-size:.82rem;
+    color:var(--ink-soft);
+    border-left:2px solid var(--amber);
+    padding-left:.7rem;
+  }
+
+  /* ---------- sections ---------- */
+  section{padding-top:3.25rem}
+
+  h2{
+    font-family:"Archivo",system-ui,sans-serif;
+    font-size:.95rem;
+    font-weight:600;
+    letter-spacing:.01em;
+    margin:0 0 1.75rem;
+    padding-bottom:.5rem;
+    border-bottom:1px solid var(--ink);
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+  }
+  h2::after{
+    content:attr(data-n);
+    font-size:.72rem;
+    font-weight:400;
+    color:var(--ink-soft);
+  }
+
+  .entry{
+    display:grid;
+    grid-template-columns:var(--gutter) 1fr;
+    gap:0 2rem;
+    padding:1.4rem 0;
+    border-bottom:1px solid var(--rule-soft);
+  }
+  .entry:last-child{border-bottom:0}
+
+  .when{
+    font-family:"Archivo",system-ui,sans-serif;
+    font-size:.8rem;
+    color:var(--ink-soft);
+    text-align:right;
+    padding-top:.3rem;
+    line-height:1.4;
+  }
+  .when .now{color:var(--amber);font-weight:500}
+
+  .role{
+    font-family:"Archivo",system-ui,sans-serif;
+    font-size:1.06rem;
+    font-weight:600;
+    margin:0;
+    letter-spacing:-.01em;
+  }
+  .org{
+    font-family:"Archivo",system-ui,sans-serif;
+    font-size:.85rem;
+    color:var(--teal);
+    margin:.2rem 0 .55rem;
+  }
+  .entry p.desc{margin:0;color:var(--ink-soft);font-size:.97rem;max-width:44em}
+
+  /* skills */
+  .skills{display:grid;gap:0}
+  .skill-row{
+    display:grid;
+    grid-template-columns:var(--gutter) 1fr;
+    gap:0 2rem;
+    padding:.85rem 0;
+    border-bottom:1px solid var(--rule-soft);
+  }
+  .skill-row:last-child{border-bottom:0}
+  .skill-row dt{
+    font-family:"Archivo",system-ui,sans-serif;
+    font-size:.8rem;
+    color:var(--ink-soft);
+    text-align:right;
+  }
+  .skill-row dd{margin:0;font-size:.97rem}
+
+  ul.plain{list-style:none;margin:0;padding:0}
+  ul.plain li{padding:.5rem 0;border-bottom:1px solid var(--rule-soft);font-size:.97rem}
+  ul.plain li:last-child{border-bottom:0}
+  ul.plain .yr{
+    font-family:"Archivo",system-ui,sans-serif;
+    font-size:.78rem;
+    color:var(--ink-soft);
+    margin-right:.85rem;
+  }
+
+  .two-col{columns:2;column-gap:2.5rem}
+  .two-col li{break-inside:avoid}
+
+  footer{
+    margin-top:3.5rem;
+    padding-top:1.5rem;
+    border-top:1px solid var(--ink);
+    font-family:"Archivo",system-ui,sans-serif;
+    font-size:.82rem;
+    color:var(--ink-soft);
+    display:flex;
+    flex-wrap:wrap;
+    gap:.5rem 2rem;
+    justify-content:space-between;
+  }
+  footer a{color:var(--teal);text-decoration:none;border-bottom:1px solid var(--rule)}
+
+  a:focus-visible,button:focus-visible{
+    outline:2px solid var(--teal);
+    outline-offset:3px;
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width:640px){
+    body{font-size:16px}
+    .entry,.skill-row{grid-template-columns:1fr;gap:.35rem}
+    .when,.skill-row dt{text-align:left;padding-top:0}
+    .two-col{columns:1}
+    .dim .label{font-size:.74rem}
+  }
+
+  /* ---------- print ---------- */
+  @media print{
+    :root{--paper:#fff}
+    body{font-size:10.5pt;color:#000}
+    .lang{display:none}
+    .wrap{max-width:none;padding:0}
+    section{padding-top:1.4rem;break-inside:avoid}
+    .entry,.skill-row{break-inside:avoid}
+    h1{font-size:26pt}
+    .meta a,footer a{color:#000;border:0}
+    .org{color:#000}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="lang">
+    <button id="btn-es" aria-pressed="true">ES</button>
+    <button id="btn-en" aria-pressed="false">EN</button>
+  </div>
+
+  <header class="hero">
+    <h1>
+      <span class="given">Luisa María</span>
+      <span class="family">Romero Martínez</span>
+    </h1>
+
+    <div class="dim" aria-hidden="true">
+      <span class="tick"></span>
+      <span class="bar"></span>
+      <span class="label" data-es="Ingeniera Mecatrónica" data-en="Mechatronics Engineer">Ingeniera Mecatrónica</span>
+      <span class="bar"></span>
+      <span class="label" data-es="Esp. en Gerencia de Proyectos" data-en="Project Management Specialization">Esp. en Gerencia de Proyectos</span>
+      <span class="bar"></span>
+      <span class="tick"></span>
+    </div>
+
+    <p class="lede"
+       data-es="Diseño, coordino y llevo a cierre proyectos técnicos: automatización, IoT, sistemas embebidos y software. Vengo de la ingeniería aplicada —semilleros de investigación, laboratorios remotos, robótica— y estoy sumando la gestión formal de proyectos para llevar esa base técnica a la planeación, el control por indicadores y el trabajo con equipos multidisciplinarios."
+       data-en="I design, coordinate and deliver technical projects: automation, IoT, embedded systems and software. My background is applied engineering — research groups, remote laboratories, robotics — and I am adding formal project management to bring that technical base into planning, metric-driven control and multidisciplinary teamwork.">
+      Diseño, coordino y llevo a cierre proyectos técnicos: automatización, IoT, sistemas embebidos y software. Vengo de la ingeniería aplicada —semilleros de investigación, laboratorios remotos, robótica— y estoy sumando la gestión formal de proyectos para llevar esa base técnica a la planeación, el control por indicadores y el trabajo con equipos multidisciplinarios.
+    </p>
+
+    <div class="meta">
+      <span data-es="Bogotá, Colombia" data-en="Bogotá, Colombia">Bogotá, Colombia</span>
+      <a href="mailto:lumaro2128@gmail.com">lumaro2128@gmail.com</a>
+      <a href="tel:+573203980575">(+57) 320 398 0575</a>
+      <a href="https://github.com/lumaro21" target="_blank" rel="noopener">github.com/lumaro21</a>
+      <a href="https://www.linkedin.com/in/luisa-romero-martinez-571485320" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+
+    <p class="status"
+       data-es="Disponibilidad inmediata. Bogotá y municipios cercanos, en remoto, híbrido o presencial. Español nativo, inglés B2."
+       data-en="Available to start immediately. Bogotá and nearby municipalities, remote, hybrid or on-site. Native Spanish, B2 English.">
+      Disponibilidad inmediata. Bogotá y municipios cercanos, en remoto, híbrido o presencial. Español nativo, inglés B2.
+    </p>
+  </header>
+
+  <section id="experiencia">
+    <h2 data-n="01"><span data-es="Experiencia" data-en="Experience">Experiencia</span></h2>
+
+    <div class="entry">
+      <div class="when"><span class="now" data-es="Feb 2026 — Actualidad" data-en="Feb 2026 — Present">Feb 2026 — Actualidad</span></div>
+      <div>
+        <p class="role" data-es="Docente de Tecnología y Robótica (bilingüe)" data-en="Bilingual Robotics &amp; Technology Teacher">Docente de Tecnología y Robótica (bilingüe)</p>
+        <p class="org">Ciudad Montes Bilingual School</p>
+        <p class="desc"
+           data-es="Planeación e implementación del currículo de tecnología y robótica con enfoque STEAM en un entorno bilingüe. Enseñanza práctica de pensamiento computacional, programación y prototipado de hardware con LEGO EV3, Raspberry Pi y Arduino."
+           data-en="Planning and delivery of the technology and robotics curriculum under STEAM methodologies in a bilingual environment. Hands-on instruction in computational thinking, programming and hardware prototyping with LEGO EV3, Raspberry Pi and Arduino.">
+          Planeación e implementación del currículo de tecnología y robótica con enfoque STEAM en un entorno bilingüe. Enseñanza práctica de pensamiento computacional, programación y prototipado de hardware con LEGO EV3, Raspberry Pi y Arduino.
+        </p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Ene 2025 — Jul 2025</div>
+      <div>
+        <p class="role" data-es="Analista de Aseguramiento de Calidad (bilingüe)" data-en="Bilingual Quality Assurance Analyst">Analista de Aseguramiento de Calidad (bilingüe)</p>
+        <p class="org">Scotiabank</p>
+        <p class="desc"
+           data-es="Ejecución de pruebas de software, reporte y seguimiento de errores, validación de sistemas y trabajo con equipos multifuncionales bilingües para asegurar la funcionalidad de los productos."
+           data-en="Software testing, bug reporting and tracking, system validation, and collaboration with cross-functional bilingual teams to ensure product functionality.">
+          Ejecución de pruebas de software, reporte y seguimiento de errores, validación de sistemas y trabajo con equipos multifuncionales bilingües para asegurar la funcionalidad de los productos.
+        </p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Ago 2024 — Feb 2026</div>
+      <div>
+        <p class="role" data-es="Presidenta, Rama Estudiantil IEEE" data-en="President, IEEE Student Branch">Presidenta, Rama Estudiantil IEEE</p>
+        <p class="org">Universidad Piloto de Colombia</p>
+        <p class="desc"
+           data-es="Dirección de proyectos tecnológicos y académicos, coordinación de equipos multidisciplinarios y representación institucional ante capítulos IEEE nacionales e internacionales."
+           data-en="Leadership of technological and academic projects, coordination of multidisciplinary teams, and institutional representation before national and international IEEE chapters.">
+          Dirección de proyectos tecnológicos y académicos, coordinación de equipos multidisciplinarios y representación institucional ante capítulos IEEE nacionales e internacionales.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <h2 data-n="02"><span data-es="Proyectos de investigación" data-en="Research projects">Proyectos de investigación</span></h2>
+
+    <div class="entry">
+      <div class="when"><span class="now" data-es="2024 — Actualidad" data-en="2024 — Present">2024 — Actualidad</span></div>
+      <div>
+        <p class="role" data-es="Laboratorio remoto para enseñanza basada en IoT" data-en="Remote laboratory for IoT-based learning">Laboratorio remoto para enseñanza basada en IoT</p>
+        <p class="org" data-es="Semillero IoT — Universidad Piloto de Colombia" data-en="IoT Research Group — Universidad Piloto de Colombia">Semillero IoT — Universidad Piloto de Colombia</p>
+        <p class="desc"
+           data-es="Desarrollo de una plataforma de laboratorio remoto que permite a estudiantes de ingeniería ejecutar experimentos en línea en la sede Girardot."
+           data-en="Development of a remote lab platform that lets engineering students run experiments online at the Girardot campus.">
+          Desarrollo de una plataforma de laboratorio remoto que permite a estudiantes de ingeniería ejecutar experimentos en línea en la sede Girardot.
+        </p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">2021 — 2023</div>
+      <div>
+        <p class="role" data-es="Ingeniería inversa de un robot limpiador de paneles solares" data-en="Reverse engineering of a solar panel cleaning robot">Ingeniería inversa de un robot limpiador de paneles solares</p>
+        <p class="org" data-es="Semillero Open Creator — Universidad Piloto de Colombia" data-en="Open Creator Research Group — Universidad Piloto de Colombia">Semillero Open Creator — Universidad Piloto de Colombia</p>
+        <p class="desc"
+           data-es="Análisis mecánico y electrónico de un robot de limpieza industrial, identificación de oportunidades de optimización y réplica de su diseño base."
+           data-en="Mechanical and electronic analysis of an industrial cleaning robot, identifying optimization opportunities and replicating its base design.">
+          Análisis mecánico y electrónico de un robot de limpieza industrial, identificación de oportunidades de optimización y réplica de su diseño base.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="competencias">
+    <h2 data-n="03"><span data-es="Competencias técnicas" data-en="Technical skills">Competencias técnicas</span></h2>
+
+    <dl class="skills">
+      <div class="skill-row">
+        <dt data-es="Programación" data-en="Programming">Programación</dt>
+        <dd>Python, C/C++, MATLAB/Simulink, SQL</dd>
+      </div>
+      <div class="skill-row">
+        <dt data-es="Automatización" data-en="Automation">Automatización</dt>
+        <dd data-es="PLC Siemens (TIA Portal), sistemas embebidos, comunicaciones seriales, neumática y electroneumática"
+            data-en="Siemens PLC (TIA Portal), embedded systems, serial communications, pneumatics and electropneumatics">PLC Siemens (TIA Portal), sistemas embebidos, comunicaciones seriales, neumática y electroneumática</dd>
+      </div>
+      <div class="skill-row">
+        <dt>IoT</dt>
+        <dd data-es="Integración de sensores, protocolos de comunicación, monitoreo en tiempo real"
+            data-en="Sensor integration, communication protocols, real-time monitoring">Integración de sensores, protocolos de comunicación, monitoreo en tiempo real</dd>
+      </div>
+      <div class="skill-row">
+        <dt data-es="Inteligencia artificial" data-en="Artificial intelligence">Inteligencia artificial</dt>
+        <dd data-es="Machine learning (TensorFlow, PyTorch), visión por computador con OpenCV, diseño e integración de chatbots"
+            data-en="Machine learning (TensorFlow, PyTorch), computer vision with OpenCV, chatbot design and integration">Machine learning (TensorFlow, PyTorch), visión por computador con OpenCV, diseño e integración de chatbots</dd>
+      </div>
+      <div class="skill-row">
+        <dt data-es="Nube y DevOps" data-en="Cloud &amp; DevOps">Nube y DevOps</dt>
+        <dd>Google Cloud, Azure, GitHub Actions</dd>
+      </div>
+      <div class="skill-row">
+        <dt data-es="Herramientas" data-en="Tools">Herramientas</dt>
+        <dd>Git/GitHub, Visual Studio, VS Code, Power Automate, PuTTY, Linux (Ubuntu, Raspbian)</dd>
+      </div>
+      <div class="skill-row">
+        <dt data-es="Gestión" data-en="Management">Gestión</dt>
+        <dd data-es="Planeación y control de proyectos, seguimiento por indicadores, coordinación de equipos multidisciplinarios, comunicación con perfiles técnicos y no técnicos"
+            data-en="Project planning and control, metric-based tracking, multidisciplinary team coordination, communication with technical and non-technical stakeholders">Planeación y control de proyectos, seguimiento por indicadores, coordinación de equipos multidisciplinarios, comunicación con perfiles técnicos y no técnicos</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section id="formacion">
+    <h2 data-n="04"><span data-es="Formación" data-en="Education">Formación</span></h2>
+
+    <div class="entry">
+      <div class="when"><span class="now" data-es="2025 — mayo 2026" data-en="2025 — May 2026">2025 — mayo 2026</span></div>
+      <div>
+        <p class="role" data-es="Especialización en Gerencia de Proyectos" data-en="Specialization in Project Management">Especialización en Gerencia de Proyectos</p>
+        <p class="org">Universidad Piloto de Colombia</p>
+        <p class="desc" data-es="En curso. Graduación prevista para mayo de 2026." data-en="In progress. Expected graduation May 2026.">En curso. Graduación prevista para mayo de 2026.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">2021 — 2025</div>
+      <div>
+        <p class="role" data-es="Ingeniería Mecatrónica" data-en="Bachelor of Mechatronics Engineering">Ingeniería Mecatrónica</p>
+        <p class="org">Universidad Piloto de Colombia</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificaciones">
+    <h2 data-n="05"><span data-es="Certificaciones" data-en="Certifications">Certificaciones</span></h2>
+    <ul class="plain two-col">
+      <li><span class="yr">2025</span><span data-es="Fundamentos de Google Cloud — Google Cloud" data-en="Google Cloud Fundamentals — Google Cloud">Fundamentos de Google Cloud — Google Cloud</span></li>
+      <li><span class="yr">2024</span><span data-es="Internet de las Cosas — Universidad Piloto de Colombia" data-en="Internet of Things — Universidad Piloto de Colombia">Internet de las Cosas — Universidad Piloto de Colombia</span></li>
+      <li><span class="yr">2024</span><span data-es="Controladores de Automatización — Universidad Piloto de Colombia" data-en="Automation Controllers — Universidad Piloto de Colombia">Controladores de Automatización — Universidad Piloto de Colombia</span></li>
+      <li><span class="yr">2024</span><span data-es="Inteligencia Artificial: Interacciones y Prompts — Universidad de Palermo" data-en="Artificial Intelligence: Interactions and Prompts — Universidad de Palermo">Inteligencia Artificial: Interacciones y Prompts — Universidad de Palermo</span></li>
+      <li><span class="yr">2024</span><span data-es="Análisis de Sistemas de Control con MATLAB — Universidad de Los Andes" data-en="Control Systems Analysis with MATLAB — Universidad de Los Andes">Análisis de Sistemas de Control con MATLAB — Universidad de Los Andes</span></li>
+      <li><span class="yr">2023</span><span data-es="Automatización I: Neumática y Electroneumática — Universidad Piloto de Colombia" data-en="Automation I: Pneumatics and Electropneumatics — Universidad Piloto de Colombia">Automatización I: Neumática y Electroneumática — Universidad Piloto de Colombia</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <span data-es="Referencias disponibles a solicitud." data-en="References available on request.">Referencias disponibles a solicitud.</span>
+    <a href="mailto:lumaro2128@gmail.com" data-es="Escríbeme" data-en="Get in touch">Escríbeme</a>
+  </footer>
+
+</div>
+
+<script>
+  (function () {
+    var nodes = document.querySelectorAll('[data-es][data-en]');
+    var btnEs = document.getElementById('btn-es');
+    var btnEn = document.getElementById('btn-en');
+
+    var titles = {
+      es: 'Luisa María Romero Martínez — Ingeniera Mecatrónica',
+      en: 'Luisa María Romero Martínez — Mechatronics Engineer'
+    };
+
+    function setLang(lang) {
+      nodes.forEach(function (n) {
+        n.textContent = n.getAttribute('data-' + lang);
+      });
+      document.documentElement.lang = lang;
+      document.title = titles[lang];
+      btnEs.setAttribute('aria-pressed', String(lang === 'es'));
+      btnEn.setAttribute('aria-pressed', String(lang === 'en'));
+      try { localStorage.setItem('cv-lang', lang); } catch (e) {}
+    }
+
+    btnEs.addEventListener('click', function () { setLang('es'); });
+    btnEn.addEventListener('click', function () { setLang('en'); });
+
+    var saved;
+    try { saved = localStorage.getItem('cv-lang'); } catch (e) {}
+    if (saved === 'en' || (!saved && (navigator.language || '').slice(0, 2) === 'en')) {
+      setLang('en');
+    }
+  })();
+</script>
+</body>
+</html>
