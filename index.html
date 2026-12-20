@@ -297,6 +297,10 @@
   .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   @keyframes ring{70%{box-shadow:0 0 0 16px rgba(54,214,180,0)}100%{box-shadow:0 0 0 0 rgba(54,214,180,0)}}
   .card.has-video{grid-template-columns:1fr 1fr}
+  .card.tall-video{grid-template-columns:1.6fr 1fr}
+  .card.has-video:not(.featured) .video{margin-top:1.2rem}
+  .video.tall{aspect-ratio:9/16;width:100%;max-width:19rem;justify-self:center;align-self:center}
+  .video video{position:absolute;inset:0;width:100%;height:100%;background:#000}
   /* robotbee mini visual */
   .bee{position:relative;aspect-ratio:1/1;max-width:15rem;width:100%;justify-self:center}
   .bee .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed color-mix(in srgb,var(--violet) 50%,transparent);animation:spin2 30s linear infinite}
@@ -615,7 +619,7 @@
         <div class="video" data-yt="GNu8sQUz7Ag"><button type="button" aria-label="Play VIGILO demo"><span class="play"></span><span class="vlabel"><span data-l="en">Watch demo</span><span data-l="es">Ver demo</span></span></button></div>
       </article>
 
-      <article class="card featured tilt spot reveal" data-tags="robotics ai">
+      <article class="card featured has-video tall-video tilt spot reveal" data-tags="robotics ai video">
         <div>
           <div class="meta"><span class="badge violet"><span data-l="en">Embodied AI</span><span data-l="es">IA encarnada</span></span><span><span data-l="en">Personal project · 2026</span><span data-l="es">Proyecto personal · 2026</span></span></div>
           <h3>RobotBee</h3>
@@ -640,11 +644,7 @@
           </details>
           <div class="tags"><span>Python</span><span>MCP</span><span>Claude</span><span>Whisper</span><span>LEGO EV3</span><span>pytest</span></div>
         </div>
-        <div class="bee" aria-hidden="true">
-          <div class="ring"></div><div class="ring r2"></div>
-          <div class="orbit"><span class="orb o1">🎙️</span><span class="orb o2">👁️</span><span class="orb o3">⚙️</span><span class="orb o4">🧠</span></div>
-          <div class="face"><span class="eye"></span><span class="eye"></span></div>
-        </div>
+        <div class="video tall" data-src="assets/robotbee-demo.mp4" style="background-image:url(assets/robotbee-poster.jpg)"><button type="button" aria-label="Play RobotBee demo"><span class="play"></span><span class="vlabel"><span data-l="en">Watch demo · English subtitles</span><span data-l="es">Ver demo · subtítulos en inglés</span></span></button></div>
       </article>
 
       <article class="card tilt spot reveal" data-tags="robotics edu">
@@ -718,8 +718,8 @@
         <div class="tags"><span>ROS 2</span><span>Raspberry Pi</span><span>Arduino</span><span>Python</span></div>
       </article>
 
-      <article class="card tilt spot reveal" data-tags="ai">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 11C12 6 8 4 4 4c0 4 2 7 8 7zM12 14c0-4 3-6 7-6 0 4-2 6-7 6z"/></svg></div>
+      <article class="card has-video tilt spot reveal" data-tags="ai video">
+        <div>
         <div class="meta"><span class="badge amber">Top 10 Colombia</span><span>NASA Space Apps 2026</span></div>
         <h3>AgroSense</h3>
         <p>
@@ -727,6 +727,8 @@
           <span data-l="es">¿Pueden los datos abiertos ayudar a un agricultor a planear su próxima cosecha? En el NASA Space Apps escribí las historias de usuario y construí la predicción con los datos oficiales del DANE. Quedamos entre los 10 mejores del país.</span>
         </p>
         <div class="tags"><span>Python</span><span>Forecasting</span><span>Open data</span><span>AgTech</span></div>
+        </div>
+        <div class="video" data-yt="8CF2QahkzMk"><button type="button" aria-label="Play AgroSense demo"><span class="play"></span><span class="vlabel"><span data-l="en">Watch demo</span><span data-l="es">Ver demo</span></span></button></div>
       </article>
 
       <article class="card tilt spot reveal d1" data-tags="robotics">
@@ -1031,6 +1033,17 @@
       f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&cc_load_policy=1&hl=' + doc.lang;
       f.title = 'YouTube video'; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
       v.innerHTML = ''; v.appendChild(f);
+    });
+  });
+
+  /* self-hosted videos: load only when clicked */
+  document.querySelectorAll('.video[data-src]').forEach(function (v) {
+    v.querySelector('button').addEventListener('click', function () {
+      var el = document.createElement('video');
+      el.src = v.dataset.src; el.controls = true; el.autoplay = true; el.playsInline = true;
+      el.setAttribute('playsinline', '');
+      v.innerHTML = ''; v.appendChild(el);
+      var p = el.play(); if (p && p.catch) p.catch(function () {});
     });
   });
 
