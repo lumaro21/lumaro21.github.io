@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Luisa María Romero Martínez — Mechatronics Engineer</title>
-<meta name="description" content="Mechatronics engineer in Bogotá who turns ideas into machines that move: robotics, applied AI and IoT, team leadership and technology education.">
+<meta name="description" content="Mechatronics engineer in Bogotá building robots, AI agents and IoT systems that work in the real world. GovTech Hackathon winner.">
 <meta property="og:title" content="Luisa María Romero Martínez — Mechatronics Engineer">
-<meta property="og:description" content="I build robots, lead teams and teach the next generation of builders. Bogotá, Colombia.">
+<meta property="og:description" content="Robotics, applied AI and IoT engineer. GovTech Hackathon winner. Bogotá, Colombia.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0A0F13">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2336D6B4'/%3E%3Cstop offset='1' stop-color='%238B7CFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-size='14' font-weight='800' fill='%230A0F13' text-anchor='middle'%3ELR%3C/text%3E%3C/svg%3E">
@@ -286,6 +286,17 @@
   .links-row{margin-top:auto;padding-top:1.1rem;font-size:.85rem;font-weight:600}
   .links-row a:hover{text-decoration:underline;text-underline-offset:3px}
 
+
+  /* video demos (click-to-load, no YouTube until played) */
+  .video{position:relative;aspect-ratio:16/9;border-radius:1rem;overflow:hidden;background:#000 center/cover no-repeat;border:1px solid var(--rule);box-shadow:var(--shadow)}
+  .video button{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.65));cursor:pointer;display:grid;place-items:center;color:#fff;font:inherit}
+  .video .play{width:4.2rem;height:4.2rem;border-radius:50%;background:var(--grad);display:grid;place-items:center;box-shadow:0 0 0 0 rgba(54,214,180,.6);animation:ring 2.2s infinite;transition:transform .3s}
+  .video .play::after{content:"";margin-left:.3rem;border-left:1.2rem solid #0A0F13;border-top:.75rem solid transparent;border-bottom:.75rem solid transparent}
+  .video button:hover .play{transform:scale(1.12)}
+  .video .vlabel{position:absolute;left:1rem;bottom:.8rem;font-size:.82rem;font-weight:600}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  @keyframes ring{70%{box-shadow:0 0 0 16px rgba(54,214,180,0)}100%{box-shadow:0 0 0 0 rgba(54,214,180,0)}}
+  .card.has-video{grid-template-columns:1fr 1fr}
   /* robotbee mini visual */
   .bee{position:relative;aspect-ratio:1/1;max-width:15rem;width:100%;justify-self:center}
   .bee .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed color-mix(in srgb,var(--violet) 50%,transparent);animation:spin2 30s linear infinite}
@@ -380,7 +391,7 @@
     .two{grid-template-columns:1fr;gap:3.5rem}
     .awards{position:static}
     .skills{grid-template-columns:1fr 1fr}
-    .card.featured{grid-template-columns:1fr}
+    .card.featured,.card.has-video{grid-template-columns:1fr}
     .bee{max-width:10rem;order:-1;justify-self:start;margin:.5rem 0 .5rem .8rem}
   }
   @media (max-width:680px){
@@ -449,27 +460,27 @@
     <div class="hero-grid">
       <div>
         <span class="pill fade-up"><span class="dot"></span>
-          <span data-l="en">Mechatronics Engineer · ready for the next challenge</span><span data-l="es">Ingeniera Mecatrónica · lista para el próximo reto</span>
+          <span data-l="en">Mechatronics Engineer · Robotics &amp; Applied AI</span><span data-l="es">Ingeniera Mecatrónica · Robótica e IA aplicada</span>
         </span>
         <h1>
           <span data-l="en">
-            <span class="line"><span>I build robots,</span></span>
-            <span class="line"><span>lead teams and</span></span>
-            <span class="line"><span class="rotator" data-rotate><b class="on">teach builders.</b><b>win hackathons.</b><b>ship prototypes.</b><b>spark curiosity.</b></span></span>
+            <span class="line"><span>I engineer robots</span></span>
+            <span class="line"><span>and AI that</span></span>
+            <span class="line"><span class="rotator" data-rotate><b class="on">see and act.</b><b>win hackathons.</b><b>talk to machines.</b><b>solve real problems.</b></span></span>
           </span>
           <span data-l="es">
-            <span class="line"><span>Construyo robots,</span></span>
-            <span class="line"><span>lidero equipos y</span></span>
-            <span class="line"><span class="rotator" data-rotate><b class="on">formo creadores.</b><b>gano hackatones.</b><b>creo prototipos.</b><b>enciendo ideas.</b></span></span>
+            <span class="line"><span>Diseño robots</span></span>
+            <span class="line"><span>e IA que</span></span>
+            <span class="line"><span class="rotator" data-rotate><b class="on">ven y actúan.</b><b>ganan hackatones.</b><b>hablan con máquinas.</b><b>resuelven problemas.</b></span></span>
           </span>
         </h1>
         <p class="lede fade-up d1">
-          <span data-l="en">I’m Luisa, a mechatronics engineer from Bogotá who turns bold ideas into machines that move. I’ve <strong>led an IEEE branch</strong>, <strong>won the GovTech Hackathon</strong> against 600+ applicants, and every week I watch <strong>11 classrooms</strong> discover they can build robots too.</span>
-          <span data-l="es">Soy Luisa, ingeniera mecatrónica de Bogotá, y convierto ideas audaces en máquinas que se mueven. <strong>Presidí una rama IEEE</strong>, <strong>gané la Hackatón GovTech</strong> frente a más de 600 postulantes y cada semana veo a <strong>11 grupos</strong> descubrir que ellos también pueden construir robots.</span>
+          <span data-l="en">I’m Luisa, a mechatronics engineer from Bogotá building robots, AI agents and IoT systems that work outside the lab. My team <strong>won the GovTech Hackathon</strong> with VIGILO, I’ve <strong>connected LLMs to real robots</strong> over MCP, and I <strong>tested production banking software</strong> at Scotiabank.</span>
+          <span data-l="es">Soy Luisa, ingeniera mecatrónica de Bogotá. Construyo robots, agentes de IA y sistemas IoT que funcionan fuera del laboratorio. Con mi equipo <strong>ganamos la Hackatón GovTech</strong> con VIGILO, he <strong>conectado LLM a robots reales</strong> con MCP y <strong>probé software bancario en producción</strong> en Scotiabank.</span>
         </p>
         <div class="cta fade-up d2">
           <a class="btn primary magnetic" href="#work">
-            <span data-l="en">See what I’ve built</span><span data-l="es">Mira lo que he construido</span>
+            <span data-l="en">Watch the demos</span><span data-l="es">Mira los demos</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
           <a class="btn magnetic" href="#contact"><span data-l="en">Let’s talk</span><span data-l="es">Hablemos</span></a>
@@ -502,8 +513,8 @@
 <!-- marquee -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>Robotics</span><span>ROS 2</span><span>Applied AI</span><span>MCP · LLM agents</span><span>IoT</span><span>Python</span><span>Rust</span><span>Siemens PLC</span><span>Digital twins</span><span>STEAM</span><span>Leadership</span><span>Project management</span>
-    <span>Robotics</span><span>ROS 2</span><span>Applied AI</span><span>MCP · LLM agents</span><span>IoT</span><span>Python</span><span>Rust</span><span>Siemens PLC</span><span>Digital twins</span><span>STEAM</span><span>Leadership</span><span>Project management</span>
+    <span>Robotics</span><span>ROS 2</span><span>Applied AI</span><span>MCP · LLM agents</span><span>IoT</span><span>Python</span><span>Rust</span><span>Siemens PLC</span><span>Digital twins</span><span>Computer vision</span><span>Leadership</span><span>Project management</span>
+    <span>Robotics</span><span>ROS 2</span><span>Applied AI</span><span>MCP · LLM agents</span><span>IoT</span><span>Python</span><span>Rust</span><span>Siemens PLC</span><span>Digital twins</span><span>Computer vision</span><span>Leadership</span><span>Project management</span>
   </div>
 </div>
 
@@ -543,7 +554,7 @@
         <span class="big" aria-hidden="true">03</span>
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></svg></div>
         <h3><span data-l="en">Leadership</span><span data-l="es">Liderazgo</span></h3>
-        <p><span data-l="en">I lead from the front. I took the helm of my university’s IEEE branch, won the GovTech Hackathon with my team, and guide 11 class groups from a blank page to a robot that works.</span><span data-l="es">Lidero desde adelante. Tomé el timón de la rama IEEE de mi universidad, gané la Hackatón GovTech con mi equipo y guío a 11 grupos desde la hoja en blanco hasta un robot que funciona.</span></p>
+        <p><span data-l="en">I lead from the front. I took the helm of my university’s IEEE branch, shipped a winning product in 24 hours with my GovTech team, and coordinate multidisciplinary projects from requirements to a working system.</span><span data-l="es">Lidero desde adelante. Tomé el timón de la rama IEEE de mi universidad, entregamos un producto ganador en 24 horas en la GovTech y coordino proyectos multidisciplinarios desde los requisitos hasta un sistema que funciona.</span></p>
         <ul>
           <li><span data-l="en">President, IEEE Student Branch</span><span data-l="es">Presidenta, Rama Estudiantil IEEE</span></li>
           <li><span data-l="en">Specialization in Project Management</span><span data-l="es">Especialización en Gerencia de Proyectos</span></li>
@@ -554,8 +565,8 @@
     <div class="stats">
       <div class="stat reveal"><b><span data-count="600">600</span>+</b><span><span data-l="en">applicants in the GovTech Hackathon we won</span><span data-l="es">postulantes en la Hackatón GovTech que ganamos</span></span></div>
       <div class="stat reveal d1"><b>Top <span data-count="10">10</span></b><span><span data-l="en">in Colombia at NASA Space Apps 2026</span><span data-l="es">en Colombia en el NASA Space Apps 2026</span></span></div>
-      <div class="stat reveal d2"><b><span data-count="11">11</span></b><span><span data-l="en">class groups building robots with me</span><span data-l="es">grupos construyendo robots conmigo</span></span></div>
-      <div class="stat reveal d3"><b><span data-count="7">7</span></b><span><span data-l="en">robotics, AI and IoT projects shipped</span><span data-l="es">proyectos de robótica, IA e IoT construidos</span></span></div>
+      <div class="stat reveal d2"><b><span data-count="24">24</span>h</b><span><span data-l="en">to build VIGILO, the GovTech winner</span><span data-l="es">para construir VIGILO, el ganador de la GovTech</span></span></div>
+      <div class="stat reveal d3"><b><span data-count="3">3</span></b><span><span data-l="en">project demos you can watch below</span><span data-l="es">demos en video para ver aquí abajo</span></span></div>
     </div>
   </section>
 
@@ -571,11 +582,38 @@
         <button type="button" class="chip" data-filter="robotics" aria-pressed="false"><span data-l="en">Robotics</span><span data-l="es">Robótica</span></button>
         <button type="button" class="chip" data-filter="ai" aria-pressed="false"><span data-l="en">AI</span><span data-l="es">IA</span></button>
         <button type="button" class="chip" data-filter="iot" aria-pressed="false">IoT</button>
-        <button type="button" class="chip" data-filter="edu" aria-pressed="false"><span data-l="en">Education</span><span data-l="es">Educación</span></button>
+        <button type="button" class="chip" data-filter="video" aria-pressed="false">▶ <span data-l="en">Demos</span><span data-l="es">Demos</span></button>
       </div>
     </div>
 
     <div class="grid" id="projects">
+
+      <article class="card featured has-video tilt spot reveal" data-tags="ai video">
+        <div>
+          <div class="meta"><span class="badge amber">🏆 <span data-l="en">GovTech Hackathon winner</span><span data-l="es">Ganador Hackatón GovTech</span></span><span><span data-l="en">Team GOVSOLVE · Dec 2026</span><span data-l="es">Equipo GOVSOLVE · dic 2026</span></span></div>
+          <h3>VIGILO</h3>
+          <p>
+            <span data-l="en"><span class="hook">A lawyer with 100 cases loses about 4 hours a day checking court portals.</span>VIGILO turns that into one search: type the case number once and see every update with its official source, pulled from three judicial systems (CPNU, Publicaciones Procesales and SAMAI). An AI assistant summarizes each case and shows which court action every fact comes from. We built it in 24 hours and won.</span>
+            <span data-l="es"><span class="hook">Un abogado con 100 procesos pierde unas 4 horas al día revisando portales judiciales.</span>VIGILO lo convierte en una sola búsqueda: escribes el radicado una vez y ves cada novedad con su fuente oficial, tomada de tres sistemas judiciales (CPNU, Publicaciones Procesales y SAMAI). Un asistente de IA resume cada proceso y muestra de qué actuación sale cada dato. Lo construimos en 24 horas y ganamos.</span>
+          </p>
+          <details>
+            <summary><span data-l="en">Why it’s trustworthy</span><span data-l="es">Por qué es confiable</span></summary>
+            <ul data-l="en">
+              <li>Every decision is linked to its notification and its document.</li>
+              <li>If a source is down, VIGILO says so instead of guessing.</li>
+              <li>Works with real cases without storing case files or party names.</li>
+            </ul>
+            <ul data-l="es">
+              <li>Cada decisión queda enlazada a su notificación y a su documento.</li>
+              <li>Si una fuente falla, VIGILO lo dice en vez de adivinar.</li>
+              <li>Funciona con procesos reales sin guardar expedientes ni nombres de las partes.</li>
+            </ul>
+          </details>
+          <div class="tags"><span>AI agents</span><span>Public data APIs</span><span>LegalTech</span><span>24h build</span></div>
+          <div class="links-row"><a href="https://hack.usecroma.com/galeria/5c260236-d5a7-4eba-8010-6ae6e2cb4126" target="_blank" rel="noopener"><span data-l="en">Hackathon gallery</span><span data-l="es">Galería de la hackatón</span> ↗</a></div>
+        </div>
+        <div class="video" data-yt="GNu8sQUz7Ag"><button type="button" aria-label="Play VIGILO demo"><span class="play"></span><span class="vlabel"><span data-l="en">Watch demo</span><span data-l="es">Ver demo</span></span></button></div>
+      </article>
 
       <article class="card featured tilt spot reveal" data-tags="robotics ai">
         <div>
@@ -710,7 +748,7 @@
     <div class="sec-head">
       <div class="reveal">
         <p class="kicker"><span data-l="en">Path</span><span data-l="es">Camino</span></p>
-        <h2><span data-l="en">Leading, testing, <span class="grad-text">teaching</span>.</span><span data-l="es">Liderar, probar, <span class="grad-text">enseñar</span>.</span></h2>
+        <h2><span data-l="en">Building, testing, <span class="grad-text">leading</span>.</span><span data-l="es">Construir, probar, <span class="grad-text">liderar</span>.</span></h2>
       </div>
     </div>
     <div class="two">
@@ -721,8 +759,8 @@
           <h3><span data-l="en">Bilingual Technology &amp; Robotics Teacher</span><span data-l="es">Docente bilingüe de Tecnología y Robótica</span></h3>
           <p class="where">Ciudad Montes Bilingual School · Bogotá</p>
           <p>
-            <span data-l="en">Every week, 11 class groups go from “I can’t” to “look what I built”. I design the STEAM robotics curriculum, lead prototyping with LEGO EV3, Raspberry Pi and Arduino, teach applied AI and automation, and automate my own planning with Power Automate, Apps Script and AI agents.</span>
-            <span data-l="es">Cada semana, 11 grupos pasan del «no puedo» al «mira lo que construí». Diseño el currículo STEAM de robótica, dirijo prototipos con LEGO EV3, Raspberry Pi y Arduino, enseño IA y automatización aplicadas, y automatizo mi propia planeación con Power Automate, Apps Script y agentes de IA.</span>
+            <span data-l="en">Where I prototype every week: LEGO EV3, Raspberry Pi and Arduino builds taken from requirements to working robots, applied AI and automation projects, and my own workflows automated with Power Automate, Apps Script and AI agents. Teaching it to 11 groups keeps my explanations sharp.</span>
+            <span data-l="es">Donde prototipo cada semana: robots con LEGO EV3, Raspberry Pi y Arduino llevados de los requisitos a algo que funciona, proyectos de IA y automatización aplicadas, y mis propios flujos automatizados con Power Automate, Apps Script y agentes de IA. Explicarlo a 11 grupos me obliga a entenderlo a fondo.</span>
           </p>
         </li>
         <li class="reveal">
@@ -766,7 +804,7 @@
           <div class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3a3 3 0 0 1-3 4M7 5H4a3 3 0 0 0 3 4"/></svg></div>
           <div>
             <h3><span data-l="en">Winner — GovTech Hackathon</span><span data-l="es">Ganadora — Hackatón GovTech</span></h3>
-            <p><span data-l="en">2026 · first place among 600+ applicants and 50 teams</span><span data-l="es">2026 · primer lugar entre más de 600 postulantes y 50 equipos</span></p>
+            <p><span data-l="en">Dec 2026 · VIGILO, among 600+ applicants and 50 teams</span><span data-l="es">Dic 2026 · VIGILO, entre más de 600 postulantes y 50 equipos</span></p>
           </div>
         </div>
         <div class="award tilt reveal d1">
@@ -805,8 +843,8 @@
         <div class="pills"><span>Python</span><span>Rust</span><span>TypeScript</span><span>React</span><span>FastAPI</span><span>C/C++</span><span>SQL</span><span><span data-l="en">LLM agents · MCP</span><span data-l="es">Agentes LLM · MCP</span></span><span>Claude Code</span><span>Whisper</span><span>OpenCV</span><span>Linux</span><span>Git</span><span>Google Cloud</span></div>
       </div>
       <div class="skill-group s3 tilt reveal d2">
-        <h3><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></svg></i><span data-l="en">Leadership &amp; teaching</span><span data-l="es">Liderazgo y docencia</span></h3>
-        <div class="pills"><span><span data-l="en">Team leadership</span><span data-l="es">Liderazgo de equipos</span></span><span><span data-l="en">Planning &amp; KPIs</span><span data-l="es">Planeación e indicadores</span></span><span><span data-l="en">Risk tracking</span><span data-l="es">Gestión de riesgos</span></span><span><span data-l="en">Test design</span><span data-l="es">Diseño de pruebas</span></span><span>Jira</span><span>Azure DevOps</span><span>Agile</span><span>Power Automate</span><span>Google Apps Script</span><span><span data-l="en">STEAM curriculum</span><span data-l="es">Currículo STEAM</span></span><span><span data-l="en">Spanish · English B2</span><span data-l="es">Español · Inglés B2</span></span></div>
+        <h3><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></svg></i><span data-l="en">Leadership &amp; delivery</span><span data-l="es">Liderazgo y entrega</span></h3>
+        <div class="pills"><span><span data-l="en">Team leadership</span><span data-l="es">Liderazgo de equipos</span></span><span><span data-l="en">Planning &amp; KPIs</span><span data-l="es">Planeación e indicadores</span></span><span><span data-l="en">Risk tracking</span><span data-l="es">Gestión de riesgos</span></span><span><span data-l="en">Test design</span><span data-l="es">Diseño de pruebas</span></span><span>Jira</span><span>Azure DevOps</span><span>Agile</span><span>Power Automate</span><span>Google Apps Script</span><span><span data-l="en">Technical communication</span><span data-l="es">Comunicación técnica</span></span><span><span data-l="en">Spanish · English B2</span><span data-l="es">Español · Inglés B2</span></span></div>
       </div>
     </div>
 
@@ -826,8 +864,8 @@
     <p class="kicker"><span data-l="en">Contact</span><span data-l="es">Contacto</span></p>
     <h2><span data-l="en">Let’s build something that <span class="grad-text">works in the real world</span>.</span><span data-l="es">Construyamos algo que <span class="grad-text">funcione en el mundo real</span>.</span></h2>
     <p>
-      <span data-l="en">Got a robot that needs a brain, a team that needs a lead, or a classroom that needs a spark? I’m open to robotics, applied AI, automation and tech education roles: in Bogotá, remote, or anywhere with visa sponsorship.</span>
-      <span data-l="es">¿Tienes un robot que necesita cerebro, un equipo que necesita liderazgo o un salón que necesita una chispa? Estoy abierta a roles de robótica, IA aplicada, automatización y educación en tecnología: en Bogotá, remoto o en cualquier lugar con patrocinio de visa.</span>
+      <span data-l="en">Got a robot that needs a brain, a system that needs to talk to AI, or a project that needs someone to own it? I’m open to robotics, applied AI, automation and engineering roles: in Bogotá, remote, or anywhere with visa sponsorship.</span>
+      <span data-l="es">¿Tienes un robot que necesita cerebro, un sistema que necesita hablar con IA o un proyecto que necesita a alguien que se haga cargo? Estoy abierta a roles de robótica, IA aplicada, automatización e ingeniería: en Bogotá, remoto o en cualquier lugar con patrocinio de visa.</span>
     </p>
     <div class="cta">
       <a class="btn primary magnetic" href="mailto:lumaro2128@gmail.com">
@@ -980,6 +1018,19 @@
         card.classList.remove('pop');
         if (show) { card.classList.add('in'); void card.offsetWidth; if (!reduce) card.classList.add('pop'); }
       });
+    });
+  });
+
+
+  /* video facades: load YouTube only when clicked */
+  document.querySelectorAll('.video[data-yt]').forEach(function (v) {
+    var id = v.dataset.yt;
+    v.style.backgroundImage = 'url(https://i.ytimg.com/vi/' + id + '/hqdefault.jpg)';
+    v.querySelector('button').addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&cc_load_policy=1&hl=' + doc.lang;
+      f.title = 'YouTube video'; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+      v.innerHTML = ''; v.appendChild(f);
     });
   });
 
